@@ -1,3 +1,1 @@
 # frost-clipper
-
-# frost-clipper
