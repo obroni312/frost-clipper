@@ -2,8 +2,8 @@
 resolver = "2"
 members = [
     "crates/frost-core",
-    "crates/frost-storage",
-    "crates/frost-keyring",
+    #"crates/frost-storage",
+    #"crates/frost-keyring",
     "src-tauri",
 ]
 
