@@ -1,0 +1,17 @@
+title = "Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "frost-google-oauth-client-secret"
+description = "Google OAuth client secret"
+regex = '''GOCSPX-[A-Za-z0-9_-]{28}'''
+tags = ["google", "oauth", "secret"]
+
+[allowlist]
+description = "Allow obvious placeholder templates"
+paths = [
+    '''\.env\.example$''',
+    '''client_secret\.example\.json$''',
+]
